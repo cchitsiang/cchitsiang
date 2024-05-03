@@ -8,9 +8,7 @@
   <img src="https://badges.pufler.dev/commits/monthly/cchitsiang" alt="cchitsiang" />
 </p>
 
-<p align="left">
-  <img align="center" src="https://github-readme-stats.calvinchankf.vercel.app/api?username=cchitsiang&show_icons=true&hide=issues" alt="cchitsiang" />
-</p>
+
 
 ### My Most Used Tech Stack
 [![SkillIcons](https://skillicons.dev/icons?i=js,ts,dotnet,react,nodejs,nestjs,mongodb,prisma,docker)](https://skillicons.dev)
@@ -20,6 +18,9 @@
 ### My Last Stars
 [![Last Stars Display](https://badges.pufler.dev/last-stars/cchitsiang?count=6&padding=15&perRow=2)](https://badges.pufler.dev)
 
+<p align="left">
+  <img align="center" src="https://github-readme-stats.calvinchankf.vercel.app/api?username=cchitsiang&show_icons=true&hide=issues" alt="cchitsiang" />
+</p>
 
 <!--![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cchitsiang)-->
 
