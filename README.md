@@ -19,7 +19,8 @@
 [![Last Stars Display](https://badges.pufler.dev/last-stars/cchitsiang?count=6&padding=15&perRow=2)](https://badges.pufler.dev)
 
 <p align="left">
-  <img align="center" src="https://github-readme-stats.calvinchankf.vercel.app/api?username=cchitsiang&show_icons=true&hide=issues" alt="cchitsiang" />
+<!--   <img align="center" src="https://github-readme-stats.calvinchankf.vercel.app/api?username=cchitsiang&show_icons=true&hide=issues" alt="cchitsiang" /> -->
+  <img align="center" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=343107&image_size=auto" alt="cchitsiang" />
 </p>
 
 <!--![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cchitsiang)-->
