@@ -4,8 +4,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=cchitsiang" alt="cchitsiang" />
-  <img src="https://badges.pufler.dev/years/cchitsiang" alt="cchitsiang" />
-  <img src="https://badges.pufler.dev/commits/monthly/cchitsiang" alt="cchitsiang" />
 </p>
 
 
